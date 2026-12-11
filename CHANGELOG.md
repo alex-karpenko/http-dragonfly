@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.5.4] - 2026-12-11
+### Details
+#### Fixed
+- Update vulnerable dependencies by @alex-karpenko in [#53](https://github.com/alex-karpenko/http-dragonfly/pull/53)
+
 ## [0.5.3] - 2026-11-26
 ### Details
 #### Added
@@ -209,6 +214,7 @@ All notable changes to this project will be documented in this file.
 ## New Contributors
 * @alex-karpenko made their first contribution in [#1](https://github.com/alex-karpenko/http-dragonfly/pull/1)
 
+[0.5.4]: https://github.com/alex-karpenko/http-dragonfly/compare/v0.5.3..v0.5.4
 [0.5.3]: https://github.com/alex-karpenko/http-dragonfly/compare/v0.5.2..v0.5.3
 [0.5.2]: https://github.com/alex-karpenko/http-dragonfly/compare/v0.5.1..v0.5.2
 [0.5.1]: https://github.com/alex-karpenko/http-dragonfly/compare/v0.5.0..v0.5.1
